@@ -1,9 +1,9 @@
 ###  Code Pattern
-# Test Driven Development (TDD) in Node.js
+# Deploy an application to Openshift 4 using Redhat's universal base image
 
 By Grant Steinfeld <grant.steinfeld@ibm.com>
 
-[get the code](https://github.com/IBM/TDD-NodeJS-Containers)
+[get the code](https://github.com/IBM/python-ubi-openshift)
 
 ### Summary
 This code pattern is part of the Bee Travels project that focuses on deploying a Python currency exchange application to Openshift 4 using Redhat's universal base image
@@ -36,7 +36,7 @@ This code pattern is part of the Bee Travels project that focuses on deploying a
 
 This is the flow of the currency conversion microservice.
 
-![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/development/doc/images/architecture.jpg
+![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/development/doc/images/architecture.jpg)
 
 ***figure 1: Architecture flow***
 
