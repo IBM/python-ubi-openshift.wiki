@@ -49,10 +49,12 @@ This is the flow of the currency conversion microservice.
 
 # Steps to run this code pattern
 
-1. Clone the repo by running `git clone https://github.com/IBM/python-ubi-openshift.git`
-1. Install packages with `Pipenv`
-1. Start the Flask microservice in it's Python Virtual Environment, by running `python src/main.py`
-1. Browse the API from your browser `localhost:7878`
+
+Follow these steps to set up and run this code pattern locally and on the cloud. The steps are described in detail below.
+
+1. Clone the GitHub repository locally
+2. Build a docker image, then run it locally
+3. Deploy to IBM RedHat OpenShift 4 Cluster
 
 ### Runtimes
 
