@@ -64,7 +64,5 @@ Follow these steps to set up and run this code pattern locally and on the cloud.
 
 [Introducing the Red Hat Universal Base Image ](https://www.redhat.com/en/blog/introducing-red-hat-universal-base-image) - blog by Scott McCarty
 
-[Python Testing with pytest: Simple, Rapid, Effective, and Scalable.](https://pragprog.com/book/bopytest/python-testing-with-pytest) Okken, Brian. Pragmatic Bookshelf.
-
 [docs on flask-restplus](https://pypi.org/project/flask-restplus/)
 
