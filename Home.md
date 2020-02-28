@@ -21,7 +21,7 @@ This code pattern is part of the Bee Travels project that focuses on deploying a
 
 > Red Hat Universal Base Images (UBI) are OCI-compliant container base operating system images with complementary runtime languages and packages that are freely redistributable. Like previous RHEL base images, they are built from portions of Red Hat Enterprise Linux
 
-> This code pattern will show you how to create a world class currency conversion microservice using Test Driven Development (TDD) in Python.  This code pattern is a microservice that is a part of the [Bee Travels project](https://github.com/bee-travels-python)
+> This code pattern will show you how to create a world class currency conversion microservice using Test Driven Development (TDD) in Python.  This code pattern is a microservice that is a part of the [Bee Travels project](https://github.com/bee-travels)
 
 ### When you have completed this code pattern, you will understand how to:
 
@@ -36,7 +36,7 @@ This code pattern is part of the Bee Travels project that focuses on deploying a
 
 This is the flow of the currency conversion microservice.
 
-![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/development/doc/images/architecture.jpg)
+![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/master/doc/images/architecture.jpg)
 
 ***figure 1: Architecture flow***
 
