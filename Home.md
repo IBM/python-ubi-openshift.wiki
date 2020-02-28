@@ -62,7 +62,7 @@ Follow these steps to set up and run this code pattern locally and on the cloud.
 
 ### Related Links
 
-[Introducing the Red Hat Universal Base Image ](https://www.redhat.com/en/blog/introducing-red-hat-universal-base-image) - blog by Scott McCarty
+[Introducing the Red Hat Universal Base Image ](https://www.redhat.com/en/blog/introducing-red-hat-universal-base-image) - RedHat blog by Scott McCarty
 
-[docs on flask-restplus](https://pypi.org/project/flask-restplus/)
+[Python RESTful APIs using flask-restplus](https://pypi.org/project/flask-restplus/)
 
