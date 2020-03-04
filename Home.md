@@ -36,7 +36,7 @@ This code pattern is part of the Bee Travels project that focuses on deploying a
 
 This is the flow of the currency conversion microservice.
 
-![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/master/doc/images/architecture.jpg)
+![architecture flow diagram](https://github.com/IBM/python-ubi-openshift/blob/master/doc/images/architecture.png)
 
 ***figure 1: Architecture flow***
 
